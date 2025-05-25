@@ -44,9 +44,9 @@ The game renders a graphical board using bitmap pixels and allows two users to a
 ### How to Run
 
 1. Load the following object files into the LC-3 simulator:
+   - `p3os.obj`
    - `tic.obj`
    - `block.obj`
-   - `p3os.obj` *(optional if you’re using OS-level services)*
 
 2. Set the starting address to `x3000` and run the program.
 
